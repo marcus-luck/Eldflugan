@@ -1,0 +1,72 @@
+group,part,qty,material,size_mm,file,note
+fuselage,side_sheet,2,balsa,770.0x68.6x2.0,parts/fuselage/side_sheet.step,"2 mm balsa 'kroppsida', 1 left + 1 right (mirror). Flat pattern; bent inwards in plan when assembled."
+fuselage,former_1,1,plywood,60.5x52.5x3.0,parts/fuselage/former_1.step,3 mm plywood 'spant 1'
+fuselage,former_2,1,plywood,125.0x70.5x3.0,parts/fuselage/former_2.step,3 mm plywood 'spant 2'
+fuselage,former_3,1,plywood,71.0x57.0x3.0,parts/fuselage/former_3.step,3 mm plywood 'spant 3'
+fuselage,former_4,1,plywood,119.5x76.0x3.0,parts/fuselage/former_4.step,3 mm plywood 'spant 4'
+fuselage,longeron_lower_long,2,plywood,275.5x24.0x3.0,parts/fuselage/longeron_lower_long.step,"3 mm plywood, 2 pcs. Notched at every former."
+fuselage,longeron_upper_short,2,plywood,177.0x22.0x3.0,parts/fuselage/longeron_upper_short.step,"3 mm plywood, 2 pcs. End forks as drawn; top notches take the wing-mount blocks."
+fuselage,servo_plate,1,plywood,95.0x65.0x3.0,parts/fuselage/servo_plate.step,"3 mm plywood, room for 3 servos (throttle, elevator, rudder). Rear tab fits slot in former 4, front screwed to the hardwood blocks on former 3."
+fuselage,hardwood_block_servo_plate,2,hardwood,10.0x10.0x10.0,parts/fuselage/hardwood_block_servo_plate.step,"10x10 mm hardwood, 10 mm long, glued to former 3."
+fuselage,landing_gear_block,1,plywood,68.0x15.0x15.0,parts/fuselage/landing_gear_block.step,"15x15 mm (laminated) plywood, glued to the front of former 2; two wood screws hold the dural gear."
+fuselage,wing_mount_block_front,1,plywood,70.6x16.0x8.0,parts/fuselage/wing_mount_block_front.step,"Plywood 'bit for vingfäste', half-lapped into the upper longerons; 3 mm nylon wing screws."
+fuselage,wing_mount_block_rear,1,plywood,75.1x16.0x8.0,parts/fuselage/wing_mount_block_rear.step,"Plywood 'bit for vingfäste', half-lapped into the upper longerons; 3 mm nylon wing screws."
+fuselage,motor_mount,1,plywood,69.0x54.0x6.0,parts/fuselage/motor_mount.step,6-8 mm plywood (6 mm modelled). Slides down into the slot in former 1; side-mounted engine bolts to the arms. Drill engine holes to suit your engine.
+fuselage,nose_front,1,balsa,81.0x49.0x10.0,parts/fuselage/nose_front.step,10 mm balsa 'Front' blank 81x49 with slot for the side-mounted engine; shape to the nose after gluing.
+fuselage,nose_cheek,2,balsa,70.0x33.0x10.0,parts/fuselage/nose_cheek.step,"10 mm balsa 'Kinder' blank, 2 pcs; glued outside the sides at the nose and carved round (engine-cylinder cut-out on the engine side made after fitting)."
+fuselage,list_bottom_triangular,2,balsa,774.2x10.0x10.0,parts/fuselage/list_bottom_triangular.step,"10x10 mm triangular balsa, 2 pcs x 774 mm, in the bottom corners."
+fuselage,list_rear_top_square,2,balsa,410.4x10.0x10.0,parts/fuselage/list_rear_top_square.step,"10x10 mm balsa, 2 pcs x 410 mm, under the rear deck."
+fuselage,list_nose_top_square,2,balsa,142.7x10.0x10.0,parts/fuselage/list_nose_top_square.step,"10x10 mm balsa, 2 pcs x 143 mm, along the top of the nose sides."
+fuselage,list_rear_upright,2,balsa,28.8x10.0x10.0,parts/fuselage/list_rear_upright.step,"10x10 mm balsa uprights in the rear fuselage, 4 pcs (2 per side)."
+fuselage,list_windshield_post,2,balsa,59.9x10.0x10.0,parts/fuselage/list_windshield_post.step,"10x10 mm balsa, 2 pcs, behind the 8 mm windshield planking."
+fuselage,list_windshield_base_triangular,1,balsa,69.0x10.0x10.0,parts/fuselage/list_windshield_base_triangular.step,10x10 mm triangular balsa across the base of the windshield planking.
+fuselage,windshield_planking_8mm,1,balsa,73.7x59.9x8.0,parts/fuselage/windshield_planking_8mm.step,8 mm balsa sloping front deck of the cabin ('8 mm plankning').
+fuselage,rear_window_planking_8mm,1,balsa,79.0x59.9x8.0,parts/fuselage/rear_window_planking_8mm.step,8 mm balsa sloping rear cabin deck.
+fuselage,list_rear_window_base_triangular,1,balsa,70.6x10.0x10.0,parts/fuselage/list_rear_window_base_triangular.step,10x10 mm triangular balsa across the base of the rear-window planking.
+fuselage,bottom_planking_nose,1,balsa,152.4x73.2x2.0,parts/fuselage/bottom_planking_nose.step,"2 mm balsa, cross-grain strips (modelled as one sheet)."
+fuselage,bottom_planking_mid,1,balsa,157.0x79.8x2.0,parts/fuselage/bottom_planking_mid.step,"2 mm balsa, cross-grain strips (modelled as one sheet)."
+fuselage,bottom_planking_rear,1,balsa,463.2x80.0x2.0,parts/fuselage/bottom_planking_rear.step,"2 mm balsa, cross-grain strips (modelled as one sheet)."
+fuselage,top_planking_nose,1,balsa,142.4x72.2x2.0,parts/fuselage/top_planking_nose.step,"2 mm balsa, cross-grain strips (modelled as one sheet)."
+fuselage,top_planking_rear_deck,1,balsa,417.0x73.3x2.0,parts/fuselage/top_planking_rear_deck.step,"2 mm balsa, cross-grain strips (modelled as one sheet)."
+fuselage,tailwheel_plate_1mm,1,plywood,25.0x11.0x1.0,parts/fuselage/tailwheel_plate_1mm.step,1 mm plywood under the tail; holds the tail-wheel wire.
+landing_gear,main_gear_dural,1,dural,207.1x73.6x20.0,parts/landing_gear/main_gear_dural.step,"3 mm dural strip, 20 mm wide (width assumed), bent as drawn; 2 wood screws into the gear block."
+landing_gear,main_wheel_45,2,rubber,45.0x45.0x14.0,parts/landing_gear/main_wheel_45.step,"Ø45 mm wheel (bought), 3 mm axle."
+landing_gear,axle_M3x30,2,steel,30.0x3.0x3.0,parts/landing_gear/axle_M3x30.step,"M3 screw as axle, nut + washer + lock nut."
+landing_gear,tail_wheel_18,1,rubber,18.0x18.0x6.0,parts/landing_gear/tail_wheel_18.step,Ø18 mm tail wheel.
+landing_gear,tail_wheel_wire,1,steel,25.5x21.4x12.0,parts/landing_gear/tail_wheel_wire.step,"1.5 mm piano wire (dia. assumed), tail wheel leg."
+wing,rib_standard,22,balsa,146.5x23.5x2.0,parts/wing/rib_standard.step,"2 mm balsa, ribs 2-12 (22 pcs + spares; plan says make 28-30). Top cut 1 mm down in front of the 3x5 spar for the LE sheeting."
+wing,rib_inner,2,balsa,137.0x21.0x2.0,parts/wing/rib_inner.step,"2 mm balsa inner rib (rib 1), 2 pcs; lower - stands on the 1.5 mm ply centre plate, top planked."
+wing,leading_edge_8x15,2,balsa,600.0x15.9x11.5,parts/wing/leading_edge_8x15.step,"8x15 mm balsa, bevelled/sanded to the airfoil nose. 2 pcs x 600 mm."
+wing,spar_pine_5x13,2,pine,590.0x13.0x5.0,parts/wing/spar_pine_5x13.step,"5x13 mm pine main spar, bevelled at the centre for dihedral. 2 pcs."
+wing,spar_top_balsa_3x5,2,balsa,590.0x5.0x3.0,parts/wing/spar_top_balsa_3x5.step,3x5 mm balsa upper spar. 2 pcs.
+wing,spar_joiner_pine,2,pine,80.0x11.5x5.0,parts/wing/spar_joiner_pine.step,"Pine 'skarvförstärkning' in front of the main spars, through the inner ribs (80 mm each side)."
+wing,trailing_edge_40,2,balsa,560.0x41.0x9.8,parts/wing/trailing_edge_40.step,40 mm balsa trailing-edge stock with rib notches; flap and aileron are cut from it. Left = mirror.
+wing,flap,2,balsa,248.0x36.0x8.9,parts/wing/flap.step,"Flap cut from the trailing-edge stock (35 mm chord, 248 mm long), hinged on hardwood 'glasspinne' arms. Left = mirror."
+wing,aileron,2,balsa,248.0x32.0x8.1,parts/wing/aileron.step,"Aileron cut from the trailing-edge stock (31 mm chord, 248 mm long), 3 hinges on 0.5 mm piano wire. Left = mirror."
+wing,wing_tip_block,2,balsa,146.5x23.5x9.0,parts/wing/wing_tip_block.step,"Triangular/square balsa list at the tip, sanded to the rib shape ('vingspets'). 2 pcs."
+wing,le_sheeting_top_1mm,2,balsa,550.0x27.0x8.3,parts/wing/le_sheeting_top_1mm.step,"1 mm balsa sheeting, LE to upper spar, rib 1 - rib 12."
+wing,corner_gusset_6mm,2,balsa,27.0x25.0x6.0,parts/wing/corner_gusset_6mm.step,5-8 mm balsa 'hörnförstärkning' at the root trailing edge (6 mm modelled).
+wing,centre_plate_1.5mm,1,plywood,160.0x73.0x1.5,parts/wing/centre_plate_1.5mm.step,1.5 mm plywood centre-section plate; servo opening and three 3 mm wing-screw holes.
+wing,wing_servo_plate_1.5mm,1,plywood,68.0x62.0x1.5,parts/wing/wing_servo_plate_1.5mm.step,"1.5 mm plywood plate for the flap and aileron servos, screwed under the centre plate."
+wing,centre_sheeting_top_1mm,1,balsa,156.5x82.0x16.6,parts/wing/centre_sheeting_top_1mm.step,1 mm balsa planking over the centre section (between/over the inner ribs).
+wing,centre_te_filler,1,balsa,78.0x18.0x8.8,parts/wing/centre_te_filler.step,"Balsa filler at the centre trailing edge, shaped to the inner rib and rounded ('balsautfyllnad')."
+fin,fin_leading_edge_3x10,1,balsa,172.3x47.5x3.0,parts/fin/fin_leading_edge_3x10.step,"3 mm balsa (3x10 mm strip or 3 mm sheet), fin built flat on the board."
+fin,fin_top_3x10,1,balsa,66.8x10.0x3.0,parts/fin/fin_top_3x10.step,"3 mm balsa (3x10 mm strip or 3 mm sheet), fin built flat on the board."
+fin,fin_post_3x10,1,balsa,152.3x10.5x3.0,parts/fin/fin_post_3x10.step,"3 mm balsa (3x10 mm strip or 3 mm sheet), fin built flat on the board."
+fin,fin_bottom_3x10,1,balsa,80.6x10.0x3.0,parts/fin/fin_bottom_3x10.step,"3 mm balsa (3x10 mm strip or 3 mm sheet), fin built flat on the board."
+fin,fin_top_filler_3mm,1,balsa,40.9x26.7x3.0,parts/fin/fin_top_filler_3mm.step,"3 mm balsa (3x10 mm strip or 3 mm sheet), fin built flat on the board."
+fin,fin_rear_filler_3mm,1,balsa,37.2x28.7x3.0,parts/fin/fin_rear_filler_3mm.step,"3 mm balsa (3x10 mm strip or 3 mm sheet), fin built flat on the board."
+fin,fin_cross_strip_1_3x10,1,balsa,43.0x10.1x3.0,parts/fin/fin_cross_strip_1_3x10.step,"3 mm balsa (3x10 mm strip or 3 mm sheet), fin built flat on the board."
+fin,fin_cross_strip_2_3x10,1,balsa,51.7x10.1x3.0,parts/fin/fin_cross_strip_2_3x10.step,"3 mm balsa (3x10 mm strip or 3 mm sheet), fin built flat on the board."
+fin,fin_cross_strip_3_3x10,1,balsa,59.1x10.1x3.0,parts/fin/fin_cross_strip_3_3x10.step,"3 mm balsa (3x10 mm strip or 3 mm sheet), fin built flat on the board."
+fin,fin_dorsal_3x10,1,balsa,108.5x64.6x3.0,parts/fin/fin_dorsal_3x10.step,"3 mm balsa (3x10 mm strip or 3 mm sheet), fin built flat on the board."
+fin,rudder_3mm,1,balsa,144.0x36.5x3.0,parts/fin/rudder_3mm.step,3 mm balsa rudder (5 mm if the fin is planked with 1 mm balsa).
+fin,stab_dowel_5mm,2,hardwood,56.0x5.0x5.0,parts/fin/stab_dowel_5mm.step,5 mm hardwood dowels glued through the fin; the stab snaps onto them.
+stabiliser,stab_leading_edge_3x10,2,balsa,214.5x37.1x3.0,parts/stabiliser/stab_leading_edge_3x10.step,"3 mm balsa, stab core (drawing shows it unplanked)."
+stabiliser,stab_trailing_strip_3x10,2,balsa,214.5x10.7x3.0,parts/stabiliser/stab_trailing_strip_3x10.step,"3 mm balsa, stab core (drawing shows it unplanked)."
+stabiliser,stab_tip_filler_3mm,2,balsa,42.1x23.0x3.0,parts/stabiliser/stab_tip_filler_3mm.step,"3 mm balsa, stab core (drawing shows it unplanked)."
+stabiliser,stab_centre_filler_3mm,2,balsa,64.9x26.0x3.0,parts/stabiliser/stab_centre_filler_3mm.step,"3 mm balsa, stab core (drawing shows it unplanked)."
+stabiliser,stab_rib_1_3x10,2,balsa,57.7x10.0x3.0,parts/stabiliser/stab_rib_1_3x10.step,"3 mm balsa, stab core (drawing shows it unplanked)."
+stabiliser,stab_rib_2_3x10,2,balsa,49.1x10.0x3.0,parts/stabiliser/stab_rib_2_3x10.step,"3 mm balsa, stab core (drawing shows it unplanked)."
+stabiliser,stab_sheeting_1mm,4,balsa,214.5x88.8x1.0,parts/stabiliser/stab_sheeting_1mm.step,"1 mm balsa, top and bottom of each stab half (4 pcs)."
+stabiliser,elevator_5mm,1,balsa,435.0x35.7x5.0,parts/stabiliser/elevator_5mm.step,"5 mm balsa elevator, one piece."

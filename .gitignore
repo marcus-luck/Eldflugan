@@ -1,0 +1,23 @@
+# Autodesk Inventor
+*.ipt
+*.iam
+*.idw
+*.ipn
+*.ipj
+*.ide
+*.dwf
+*.dwfx
+OldVersions/
+*.lck
+~$*
+
+# Python
+__pycache__/
+*.pyc
+
+# Magazine scans
+Modellflyg_Nytt_*.pdf
+
+# 3D print outputs
+*.stl
+*.gcode
