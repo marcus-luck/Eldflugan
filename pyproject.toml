@@ -1,0 +1,25 @@
+[project]
+name = "eldflugan"
+version = "0.1.0"
+description = "Parametric build123d reconstruction of the Eldflugan model aircraft (Modellflyg Nytt 3/88-5/88)"
+readme = "README.md"
+license = "MIT-0"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "build123d==0.11.1",
+    "numpy==2.5.3",
+    "scipy==1.18.1",
+]
+
+[project.urls]
+Repository = "https://github.com/marcus-luck/Eldflugan"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+# Nothing to package: cad/eldflugan.py is run as a script.
+# `pip install .` only installs the dependencies.
+[tool.setuptools]
+packages = []
